@@ -9,7 +9,7 @@ hide:
 
 <img style="float: left; padding: 10px 20px 10px 10px" src="../assets/images/fortuna.webp" width="300" height="300">
 
-## Playing the game
+## Player's Turn
 
 1. Set up the starting position for mode and hexachord.
 2. Take the first verse of your selected poem.
@@ -19,7 +19,8 @@ hide:
 6. Iterate the process for each verse, drawing each time a new Major and Minor arcana cards.
 
 ---
-### Guidelines and Advice
+
+## Guidelines and Advice
 
 - You can adjust voice leading by switching fragments of lines between different voices of the schema.
 - Feel free to add extra measures and chords to the schema to best suit the prosody of the poem.

@@ -2,7 +2,7 @@ site_name: Sorti Madrigalistiche
 site_author: Nicholas Cornia
 repo_url: https://github.com/NicholasCorniaOrpheus/sorti_madrigalistiche
 nav:
-  - Wat is this game about?: index.md
+  - Introduction: index.md
   - Rules: rules_and_design.md 
   - Playing the Game: playing_the_game.md
   - References: references.md

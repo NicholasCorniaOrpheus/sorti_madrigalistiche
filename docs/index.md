@@ -16,7 +16,7 @@ _Sorti Madrigalistiche_ is a simple, yet elegant, card game designed to compose 
 
 The game provides a set of constraints for the composer(s) to write a madrigal embracing the aleatoric transformations of the musical schemata. 
 
-An example of such a compositional game is the madrigal [_O Phebo, o Sole, universal Natura_](https://nicholascorniaorpheus.github.io/sorti_madrigalistiche/examples/20250423-Santinelli-O_Phebo.pdf), based on a poem by alchemist [Francesco Maria Santinelli](https://en.wikipedia.org/wiki/Francesco_Maria_Santinelli).
+An example of such a compositional game is the madrigal [_O Phebo, o Sole, universal Natura_](https://raw.githubusercontent.com/nicholascorniaorpheus/sorti_madrigalistiche/main/docs/examples/20250423-Santinelli-O_Phebo.pdf), based on a poem by alchemist [Francesco Maria Santinelli](https://en.wikipedia.org/wiki/Francesco_Maria_Santinelli).
 
 This musical game is part of the artistic research project [A Whirlpool of Imaginary Sounds](https://www.docartes.be/en/research-projects/a-whirlpool-of-imaginary-sounds) led by [Nicholas Cornia](https://orpheusinstituut.be/en/orpheus-research-centre/researchers/nicholas-cornia) (nicholas.cornia\[at\]orpheusinstituut.be).
 
