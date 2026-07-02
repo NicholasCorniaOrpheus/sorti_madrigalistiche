@@ -10,15 +10,15 @@ nav:
 plugins:
   - search
 
-#extra_css:
-  #- assets/stylesheets/extra.css
+extra_css:
+  - assets/css/extras.css
 
 #extra_javascript:
   #- assets/javascripts/extra.js
 
 theme:
   name: material
-  custom_dir: overrides
+  #custom_dir: overrides
   #logo: assets/images/faam-logo-gold.png
   #favicon: assets/images/favicon.ico
   language: en
@@ -31,27 +31,13 @@ theme:
       quote: fontawesome/solid/quote-left
 
   font:
-      text: Sofia Sans
+      text: Crimson Pro
   palette:
-    # Palette toggle for light mode
     - scheme: default
-      primary: amber
-      default: amber
-      footer: amber
-      accent: amber
-      #toggle:
-        #icon: material/weather-night
-        #name: Switch to dark mode
-
-    # Palette toggle for dark mode
-    #- scheme: slate
-      #primary: deep purple
-      #default: deep purple
-      #footer: deep purple
-      #accent: deep purple
-      #toggle:
-        #icon: material/weather-sunny
-        #name: Switch to light mode        
+      primary: custom
+      default: custom
+      footer: custom
+      accent: amber     
 
   features:
     - navigation.instant
